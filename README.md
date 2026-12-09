@@ -24,7 +24,7 @@ Exploring frontend, backend, and modern technologies
 
 <h3 align="center">Learning Next</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=javascript,spring" />
+  <img src="https://skillicons.dev/icons?i=postgres,javascript,spring" />
 </p>
 
 ---
