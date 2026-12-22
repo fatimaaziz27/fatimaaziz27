@@ -5,8 +5,6 @@ Computer Science Student | Aspiring Java Developer<br>
 Interested in software development, programming, and problem-solving.
 </p>
 
----
-
 ## About Me
 
 - Building projects using Java and Python.
