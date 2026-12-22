@@ -51,10 +51,10 @@ Interested in software development, programming, and problem-solving.
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=fatimaaziz27&theme=github-dark&hide_border=true"/>
 </p>
-
+<!-- 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=fatimaaziz27&theme=github-dark&hide_border=true&layout=compact"/>
-</p>
+</p> -->
 
 ---
 
