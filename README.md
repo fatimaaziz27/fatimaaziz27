@@ -1,18 +1,20 @@
 <h1 align="left">Fatima Aziz</h1>
 
 <p align="left">
-Interested in web development and software engineering <br>
-Exploring frontend, backend, and modern technologies 
+Computer Science Student | Aspiring Java Developer<br>
+Interested in software development, programming, and problem-solving.
 </p>
 
 ---
 
 ## About Me
 
-- Building meaningful projects with code
-- Expanding my programming skills
-- Growing towards full-stack development
-
+- Building projects using Java and Python.
+- Exploring frontend and backend development.
+- Learning SQL and PostgreSQL.
+- Practising programming and improving problem-solving skills.
+- Working towards becoming a full-stack developer.
+- 
 ---
 
 <h2 align="center">Technologies & Tools</h2>
