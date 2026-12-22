@@ -62,4 +62,3 @@ Interested in software development, programming, and problem-solving.
 
 - **Portfolio:** https://fatimaaziz27.github.io/
 - **LinkedIn:** https://www.linkedin.com/in/fatima-aziz-a38365361/
-- **GitHub:** https://github.com/fatimaaziz27
